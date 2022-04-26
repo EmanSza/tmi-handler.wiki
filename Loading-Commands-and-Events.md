@@ -20,7 +20,7 @@ const handler = new tmiHandler ()
     .loadCommands(); // will load files in /commands
 ```
 ## load Events method
-``loadEvents()`` - Loads all events in specified directory, or `/events` if none is specified
+``loadEvents(path?)`` - Loads all events in specified directory, or `/events` if none is specified
 
 Examples:
 
